@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{7a2a89a2-f578-4d1a-9008-2e0e0646b946}</ProjectGuid>
+    <RootNamespace>MyKnightmare</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="App.cpp" />
+    <ClCompile Include="Boss.cpp" />
+    <ClCompile Include="State_Replay.cpp" />
+    <ClCompile Include="Ending.cpp" />
+    <ClCompile Include="Replay.cpp" />
+    <ClCompile Include="Crystal.cpp" />
+    <ClCompile Include="Font.cpp" />
+    <ClCompile Include="KnightmareGame.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Paths.cpp" />
+    <ClCompile Include="Player.cpp" />
+    <ClCompile Include="PlayerShot.cpp" />
+    <ClCompile Include="Record.cpp" />
+    <ClCompile Include="Render.cpp" />
+    <ClCompile Include="Renderer_D3D9.cpp" />
+    <ClCompile Include="Sound.cpp" />
+    <ClCompile Include="Sprites.cpp" />
+    <ClCompile Include="Stage.cpp" />
+    <ClCompile Include="StageData.cpp" />
+    <ClCompile Include="StageSet.cpp" />
+    <ClCompile Include="State_Game.cpp" />
+    <ClCompile Include="State_Title.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="UI.cpp" />
+    <ClCompile Include="Waves.cpp" />
+    <ClCompile Include="Weapon.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="App.h" />
+    <ClInclude Include="Boss.h" />
+    <ClInclude Include="State_Replay.h" />
+    <ClInclude Include="Ending.h" />
+    <ClInclude Include="Replay.h" />
+    <ClInclude Include="Crystal.h" />
+    <ClInclude Include="Enum.h" />
+    <ClInclude Include="Font.h" />
+    <ClInclude Include="Geometry.h" />
+    <ClInclude Include="KnightmareGame.h" />
+    <ClInclude Include="Paths.h" />
+    <ClInclude Include="Pixel.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="PlayerShot.h" />
+    <ClInclude Include="Record.h" />
+    <ClInclude Include="Render.h" />
+    <ClInclude Include="Renderer_D3D9.h" />
+    <ClInclude Include="Singleton.h" />
+    <ClInclude Include="Sound.h" />
+    <ClInclude Include="Sprites.h" />
+    <ClInclude Include="Stage.h" />
+    <ClInclude Include="StageData.h" />
+    <ClInclude Include="StageSet.h" />
+    <ClInclude Include="State.h" />
+    <ClInclude Include="State_Game.h" />
+    <ClInclude Include="State_Title.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="UI.h" />
+    <ClInclude Include="Waves.h" />
+    <ClInclude Include="GameMath.h" />
+    <ClInclude Include="GameTables.h" />
+    <ClInclude Include="Weapon.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <Target Name="CopyMapAssets" AfterTargets="Build">
+    <ItemGroup>
+      <MapAssetFiles Include="$(ProjectDir)map\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(MapAssetFiles)" DestinationFolder="$(OutDir)map\%(RecursiveDir)" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="CopyAssets" AfterTargets="Build">
+    <ItemGroup>
+      <GameAssetFiles Include="$(ProjectDir)assets\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(GameAssetFiles)" DestinationFolder="$(OutDir)assets\%(RecursiveDir)" SkipUnchangedFiles="true" />
+  </Target>
+</Project>
